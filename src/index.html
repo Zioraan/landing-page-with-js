@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,15 +17,18 @@
   <body>
     <!-- Write your HTML code here, you can delete everything withing the body tags -->
     <div class="container-fluid text-center">
-      <h1 class="mt-5">Hello Rigo!</h1>
-      <img src="./assets/img/rigo-baby.jpg" />
-      <p class="alert alert-warning mt-4">
-        If this text is <b>not</b> centered and <b>yellow</b>, you probably have
-        an error
-      </p>
-      <div class="fixed-bottom p-4">
-        Made with ❤️ by
-        <a href="https://www.4geeksacademy.com">4Geeks Academy</a>
+      <h1 style="font-size: 13rem" class="my-5">Todos</h1>
+      <div class="row">
+        <div class="col-2"></div>
+        <div class="col-8 border">
+          <div class="px-5 py-3 border-bottom d-flex justify-content-between">
+            <input id="todoInput" type="text" class="w-100" style="height: 4rem; font-size: 2rem;"/>
+            <button id="todoSubmit" class="ms-3">Add Todo</button>
+          </div>
+          <div id="todoList"></div>
+          <div id="todosRemaining" class="d-flex justify-content-start"></div>
+        </div>
+        <div class="col-2"></div>
       </div>
     </div>
 
